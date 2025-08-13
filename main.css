@@ -1,0 +1,67 @@
+body {
+    font-family: Roboto, sans-serif;
+}
+
+.navbar {
+    background-color: #24ac4c;
+}
+
+#cabecalho .nav .nav-link.active {
+    background-color: #fff;
+    color: #1edb5da8;
+}
+
+#cabecalho .nav .nav-link,
+.navbar-brand,
+.navbar-brand:hover,
+.nav-produtos .nav-link.active:hover {
+    color: #fff;
+}
+
+.navbar-toggler {
+    background-color: #fff;
+}
+
+.section-title {
+    font-family: 'Pacifico', cursive;
+    
+}
+
+#sobre-o-estabelecimento, #produtos {
+    background-color: #89e981f8;
+}
+
+.text-colored {
+    color: #0fa5eb;
+}
+
+.nav-produtos .nav-link.active,
+#fale-conosco button {
+    background-color: #24ac4c;
+    color: #fff
+}
+
+.nav-produtos .nav-link:hover {
+    color:#59cbeef5;
+}
+
+.social-links li {
+    list-style: none;
+    display: inline-block;
+}
+
+.social-links a {
+    text-decoration: none;
+}
+
+#sobre-o-estabelecimento img {
+    max-width: 100%;
+    width: 100%;
+    display: block;
+}
+
+@media  (max-width: 767px) {
+    .carousel-item img {
+        height: 280px;
+    }
+}
